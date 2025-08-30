@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "AI证件照"
+    },
+    {
+      "name": "app_name",
+      "value": "AI证件照制作"
+    },
+    {
+      "name": "processing_message",
+      "value": "正在处理中..."
+    },
+    {
+      "name": "select_photo",
+      "value": "选择照片"
+    },
+    {
+      "name": "take_photo",
+      "value": "拍摄照片"
+    },
+    {
+      "name": "process_photo",
+      "value": "开始制作"
+    },
+    {
+      "name": "save_photo",
+      "value": "保存照片"
+    },
+    {
+      "name": "camera_permission_reason",
+      "value": "需要相机权限来拍摄证件照"
+    },
+    {
+      "name": "media_permission_reason",
+      "value": "需要存储权限来保存和读取照片"
+    }
+  ]
+}
